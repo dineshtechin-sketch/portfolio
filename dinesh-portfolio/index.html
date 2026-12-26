@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dinesh Kumar S — Software Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Dinesh Kumar S, a Software Developer and BCA profile from Hindusthan Arts and Science College. Explore projects, skills, and education."
+  />
+  <meta name="theme-color" content="#09090b" />
+  <meta property="og:title" content="Dinesh Kumar S — Software Developer" />
+  <meta
+    property="og:description"
+    content="Modern dark developer portfolio showcasing projects, technical skills, and BCA background at Hindusthan Arts and Science College."
+  />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Ambient Background Layers -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--primary" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--secondary" aria-hidden="true"></div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Dinesh Kumar S Home">
+        <span class="brand-mark">DK</span>
+        <span class="brand-text">Dinesh<span class="accent-dot">.</span></span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-sm btn-primary header-cta">Let's Talk</a>
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <ul class="mobile-nav-list">
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+        <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+        <li><a href="#education" class="mobile-nav-link">Education</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn-primary mobile-drawer-cta">Start a Conversation</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="hero-status">Open to Software Developer Opportunities</span>
+          </div>
+
+          <p class="hero-greeting mono">Hello, I'm</p>
+          <h1 class="hero-title" id="hero-name">Dinesh Kumar S</h1>
+
+          <p class="hero-role">
+            <span class="gradient-text" id="hero-role">Software Developer</span>
+            <span class="hero-role-sep" aria-hidden="true">•</span>
+            <span class="hero-college" id="hero-subtitle">BCA • Hindusthan Arts and Science College</span>
+          </p>
+
+          <p class="hero-summary" id="hero-summary">
+            Passionate about building clean, responsive web applications, reliable backend APIs,
+            and practical software solutions that turn ideas into working products.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            <button type="button" class="btn btn-ghost" id="hero-copy-email" title="Copy email address">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+              </svg>
+              <span>Copy Email</span>
+            </button>
+          </div>
+
+          <div class="social-row" id="hero-socials" aria-label="Social Links">
+            <!-- Populated by js/main.js from js/data.js -->
+          </div>
+        </div>
+
+        <!-- Code Window Card -->
+        <div class="hero-visual reveal reveal-delay-1">
+          <div class="code-card" role="region" aria-label="Developer profile snippet">
+            <div class="code-card-header">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="code-filename mono">developer.config.js</span>
+              <span class="code-lang mono">JS</span>
+            </div>
+            <pre class="code-body mono"><code><span class="tok-kw">const</span> <span class="tok-var">developer</span> <span class="tok-op">=</span> {
+  <span class="tok-key">name</span>: <span class="tok-str">"Dinesh Kumar S"</span>,
+  <span class="tok-key">role</span>: <span class="tok-str">"Software Developer"</span>,
+  <span class="tok-key">degree</span>: <span class="tok-str">"BCA"</span>,
+  <span class="tok-key">college</span>: <span class="tok-str">"Hindusthan Arts &amp; Science College"</span>,
+  <span class="tok-key">focus</span>: [
+    <span class="tok-str">"Full-Stack Web Apps"</span>,
+    <span class="tok-str">"REST APIs &amp; Databases"</span>,
+    <span class="tok-str">"Clean UI Engineering"</span>
+  ],
+  <span class="tok-key">openToWork</span>: <span class="tok-bool">true</span>,
+  <span class="tok-fn">greet</span>() {
+    <span class="tok-kw">return</span> <span class="tok-str">"Let's build something meaningful."</span>;
+  }
+};</code></pre>
+            <div class="code-card-footer mono">
+              <span class="terminal-prompt">$</span>
+              <span>node developer.config.js</span>
+              <span class="terminal-output">→ Ready to ship</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Highlights Strip -->
+      <div class="container">
+        <div class="highlights-grid reveal reveal-delay-2" id="highlights-grid">
+          <!-- Populated dynamically from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-eyebrow mono">01 / About</span>
+          <h2 class="section-title">Turning academic foundations into real software</h2>
+          <p class="section-description">
+            Focused on writing maintainable code, understanding core computer science principles,
+            and shipping thoughtful user experiences.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-avatar-card glass-card reveal">
+            <img
+              src="assets/avatar.svg"
+              alt="Dinesh Kumar S developer monogram card"
+              width="320"
+              height="320"
+              loading="lazy"
+            />
+            <div class="quick-meta" id="about-meta">
+              <!-- Populated from js/data.js -->
+            </div>
+          </div>
+
+          <div class="about-content reveal reveal-delay-1">
+            <div class="about-paragraphs" id="about-paragraphs">
+              <!-- Populated from js/data.js -->
+            </div>
+
+            <div class="pillars-grid" id="pillars-grid">
+              <!-- Populated from js/data.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-eyebrow mono">02 / Technical Skills</span>
+          <h2 class="section-title">Tools &amp; technologies I work with</h2>
+          <p class="section-description">
+            A balanced toolkit spanning core programming languages, modern web interfaces,
+            backend logic, and relational/NoSQL databases.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" id="skill-filters" role="tablist" aria-label="Filter skills by category">
+          <!-- Filter tabs populated dynamically -->
+        </div>
+
+        <div class="skills-grid" id="skills-grid" aria-live="polite">
+          <!-- Skills populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-eyebrow mono">03 / Featured Work</span>
+          <h2 class="section-title">Selected projects</h2>
+          <p class="section-description">
+            Practical applications demonstrating full-stack development, problem solving,
+            database design, and responsive interfaces. Click any project for architecture details.
+          </p>
+        </div>
+
+        <div class="projects-toolbar reveal">
+          <div class="filter-bar" id="project-filters" role="tablist" aria-label="Filter projects by category">
+            <!-- Project filter buttons populated dynamically -->
+          </div>
+          <label class="search-box" aria-label="Search projects">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input
+              type="search"
+              id="project-search"
+              placeholder="Search projects or tech..."
+              autocomplete="off"
+            />
+          </label>
+        </div>
+
+        <div class="projects-grid" id="projects-grid" aria-live="polite">
+          <!-- Project cards populated dynamically -->
+        </div>
+        <p class="empty-state" id="projects-empty" hidden>
+          No projects match your current filter. Try clearing the search or selecting “All”.
+        </p>
+      </div>
+    </section>
+
+    <!-- Education & Journey Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-eyebrow mono">04 / Education &amp; Journey</span>
+          <h2 class="section-title">Academic profile</h2>
+          <p class="section-description">
+            Building strong computer science fundamentals through the BCA program at
+            Hindusthan Arts and Science College and hands-on project development.
+          </p>
+        </div>
+
+        <div class="timeline" id="education-timeline">
+          <!-- Timeline entries populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-eyebrow mono">05 / Contact</span>
+          <h2 class="section-title">Let's build something together</h2>
+          <p class="section-description">
+            Interested in hiring, collaborating on a project, or discussing software engineering?
+            Reach out directly using the form or email below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="glass-card contact-card">
+              <h3>Direct Channels</h3>
+              <p class="contact-lead">
+                I'm currently open to internships, entry-level software developer roles, and
+                collaborative web/software projects.
+              </p>
+
+              <div class="contact-list" id="contact-list">
+                <!-- Populated from js/data.js -->
+              </div>
+
+              <div class="contact-socials" id="contact-socials">
+                <!-- Populated from js/data.js -->
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap reveal reveal-delay-1">
+            <form class="glass-card contact-form" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="sender-name">Your Name</label>
+                  <input
+                    type="text"
+                    id="sender-name"
+                    name="name"
+                    placeholder="e.g. Arun Prasad"
+                    required
+                  />
+                  <span class="field-error" id="error-name"></span>
+                </div>
+                <div class="form-group">
+                  <label for="sender-email">Email Address</label>
+                  <input
+                    type="email"
+                    id="sender-email"
+                    name="email"
+                    placeholder="you@example.com"
+                    required
+                  />
+                  <span class="field-error" id="error-email"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="sender-subject">Subject</label>
+                <input
+                  type="text"
+                  id="sender-subject"
+                  name="subject"
+                  placeholder="Opportunity / Project Collaboration"
+                  required
+                />
+                <span class="field-error" id="error-subject"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="sender-message">Message</label>
+                <textarea
+                  id="sender-message"
+                  name="message"
+                  rows="5"
+                  placeholder="Tell me about the role, project, or idea..."
+                  required
+                ></textarea>
+                <span class="field-error" id="error-message"></span>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-full">
+                  <span>Send Message</span>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m22 2-7 20-4-9-9-4Z"></path>
+                    <path d="M22 2 11 13"></path>
+                  </svg>
+                </button>
+              </div>
+
+              <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <span class="brand-mark">DK</span>
+          <span class="brand-text">Dinesh Kumar S</span>
+        </a>
+        <p class="footer-copy">
+          &copy; <span id="current-year">2026</span> Dinesh Kumar S. Built with clean HTML, CSS &amp; JavaScript.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#home" class="back-to-top" aria-label="Back to top">
+          Top ↑
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden>
+    <div
+      class="modal-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      tabindex="-1"
+    >
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+      <div id="modal-content">
+        <!-- Populated dynamically when a project is clicked -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
